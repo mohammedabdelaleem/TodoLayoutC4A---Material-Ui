@@ -13,16 +13,16 @@ export default function Layout() {
 
       <MyDrawer drawerWidth={drawerWidth} />
 
-      <Box
+      <Box component='main'
        sx={{
             width: `calc(100% - ${drawerWidth}px)`,
-            height:'92vh',
+            // height:'92vh',
             ml: `${drawerWidth}px`,
             mt:'10px',
             display:'flex',
             justifyContent:'center',
           }}
-      className="">
+     >
         <Outlet />
       </Box>
     </div>
